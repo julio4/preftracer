@@ -1,0 +1,5 @@
+package-lock.json
+dist/
+coverage/
+recordings/
+preftracer-*-*frames.json

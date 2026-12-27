@@ -1,0 +1,26 @@
+# Dependencies, builds, and test output
+node_modules/
+dist/
+coverage/
+.vite/
+*.tsbuildinfo
+*.log
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.npmrc
+*.pem
+*.key
+
+# Traces include private objectives, messages, and model responses.
+preftracer-*-*frames.json
+recordings/
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
